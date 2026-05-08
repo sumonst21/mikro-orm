@@ -58,14 +58,14 @@
     "access": "public"
   },
   "dependencies": {
-    "@mikro-orm/knex": "6.4.11",
+    "@mikro-orm/knex": "6.6.14",
     "pg": "8.14.1",
     "postgres-array": "3.0.4",
     "postgres-date": "2.1.0",
     "postgres-interval": "4.0.2"
   },
   "devDependencies": {
-    "@mikro-orm/core": "^6.4.11"
+    "@mikro-orm/core": "^7.0.14"
   },
   "peerDependencies": {
     "@mikro-orm/core": "^6.0.0"
